@@ -4,17 +4,7 @@
 # Expected Points!
 There's a wave of "nerding out" happening in the world of football and best believe I'm a contributor. In this repository, I develop a basic model for implementing the expected points of English Premier League teams. All the important context as to what expected points are and what technology was used is outlined below but indulge me for a bit. Have you ever watched a bunch of football matches for a particular team and wondered how they're getting away with more results than they deserve? What about when your team plays and you whisper a "We got away with that one" when the match ends? Well, this aims to visualise and quantify that.
 
-<!DOCTYPE html>
-<html>
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Which Teams Are Outperforming Their Performances?</title>
-</head>
-<body>
-	<iframe style="background: #21313C;border: none;border-radius: 2px;box-shadow: 0 2px 10px 0 rgba(70, 76, 79, .2);" width="640" height="480" src="https://charts.mongodb.com/charts-project-0-wcwnz/embed/charts?id=65ef2987-76d1-4818-8cf3-27384f47cfac&maxDataAge=3600&theme=dark&autoRefresh=true"></iframe>
-</body>
-</html>
+![Which Teams Are Outperforming Their Performances_](https://github.com/fumeyd/FBref-xPts/assets/122688889/21ed6e26-c297-41f8-a062-fc52f274666a)
 
 ## What are Expected Points? 
 Expected Points (xPts), as it says on the tin, are the points a team is expected to get given their performances in a match(es). It uses another nerd-favourite concept known as expected goals (there's a lot of 'expected' going around so we're just going to call this one xG). xG aims to quantify a team's performances given the location of shots they've taken (and some more factors I wouldn't get into) and the same for the ones they've conceded. xG is a probabilistic model, and so you'll get something between a 0 and 1 for how likely a shot is expected to be a goal along with the factors alluded to earlier. In isolation, xG doesn't really tell us the absolute about how a team has performed but if you look at a range of that team's xG and xGC (xG conceded) it can paint a really telling picture. 
